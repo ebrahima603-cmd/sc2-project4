@@ -1,0 +1,7 @@
+src/epidemic
+*.mod
+*.o
+__pycache__/
+run/counts*.csv
+run/snapshots*.csv
+run/figures/
