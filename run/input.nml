@@ -1,0 +1,7 @@
+&simulation
+  width = 30, height = 30,
+  agents = 900, initial_sick = 6,
+  contagion = 0.08, recovery = 0.01,
+  vaccinated_fraction = 0.00,
+  steps = 750, seed = 12001, snapshot_every = 50
+/
