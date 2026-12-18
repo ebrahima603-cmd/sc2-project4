@@ -1,0 +1,15 @@
+Build from the top-level project directory:
+
+    make -C src
+
+Requires GNU Fortran and Make. The executable is src/epidemic.
+For an explicit compiler build without Make, run the following from src/:
+
+    gfortran -O2 -std=f2008 -Wall -Wextra settings.f90 walkers.f90 output.f90 main.f90 -o epidemic
+
+For a build with runtime checking, run:
+
+    make -C src clean
+    make -C src FFLAGS='-g -O0 -std=f2008 -Wall -Wextra -fcheck=all -fbacktrace'
+
+See run/README for run and figure commands.
